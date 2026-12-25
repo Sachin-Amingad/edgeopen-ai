@@ -1,0 +1,56 @@
+[
+  {
+    "id": "intel-d270",
+    "title": "Intel GPU D270: software readiness for frontier inference",
+    "date": "2026-12-23",
+    "category": "GPU",
+    "summary": "Intel reports pre-production D270 validation using vLLM and SGLang, including low-precision model checkpoints. The test card had 160 GiB LPDDR5X; this is data-center inference hardware, not a retail edge GPU.",
+    "tags": ["Intel", "GPU", "INT4", "vLLM"],
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+  },
+  {
+    "id": "jetson-orin-nano",
+    "title": "Jetson Orin Nano Super: a compact edge development platform",
+    "date": "2026-12-24",
+    "category": "Edge AI",
+    "summary": "Platform watch: the 8 GB unified-memory kit offers up to 67 sparse INT8 TOPS in Super mode. This is an existing product, not a new December launch.",
+    "tags": ["NVIDIA", "Jetson", "INT8", "Robotics"],
+    "url": "https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/"
+  },
+  {
+    "id": "jetson-thor",
+    "title": "Jetson AGX Thor and T5000: larger models at the edge",
+    "date": "2026-12-24",
+    "category": "Edge AI",
+    "summary": "Platform watch: Thor combines a Blackwell GPU and 128 GB of shared LPDDR5X memory. Its advertised 2,070 FP4 sparse TFLOPS are a peak vendor figure, not directly comparable to dense INT8 TOPS.",
+    "tags": ["NVIDIA", "Thor", "FP4", "Robotics"],
+    "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/"
+  },
+  {
+    "id": "dragonwing-iq9",
+    "title": "Qualcomm Dragonwing IQ9: industrial edge compute",
+    "date": "2026-12-24",
+    "category": "Edge AI",
+    "summary": "Platform watch: the IQ-9075 targets demanding industrial applications with up to 100 dense INT8 TOPS, camera interfaces and integrated safety features. Evaluate SDK operator support and thermals with your workload.",
+    "tags": ["Qualcomm", "NPU", "Industrial", "INT8"],
+    "url": "https://www.qualcomm.com/internet-of-things/products/iq9-series/iq-9075"
+  },
+  {
+    "id": "gemma-litert",
+    "title": "LiteRT-LM and Gemma 4 E2B: mixed-precision on-device inference",
+    "date": "2026-12-24",
+    "category": "Open Source",
+    "summary": "Model watch: a documented Gemma 4 E2B LiteRT-LM revision weighs 2.58 GB on disk. Its mixed-precision tensors and memory-mapped embeddings mean file size and resident memory are different measures.",
+    "tags": ["Google", "LiteRT", "Gemma", "Quantization"],
+    "url": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/blob/95d108359598714b42933b5efff29987823e688b/README.md"
+  },
+  {
+    "id": "tensorrt-rtx",
+    "title": "Torch-TensorRT-RTX: measuring diffusion inference improvements",
+    "date": "2026-12-17",
+    "category": "Benchmarks",
+    "summary": "NVIDIA describes compiling diffusion transformer workloads for RTX. Compare the reported results using the same model, input shapes, warm-up policy and device; they are not universal speedups.",
+    "tags": ["NVIDIA", "TensorRT", "Latency", "Profiling"],
+    "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+  }
+]
