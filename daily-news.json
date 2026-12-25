@@ -1,21 +1,210 @@
 [
   {
-    "id": "intel-d270",
-    "title": "Intel GPU D270: software readiness for frontier inference",
-    "date": "2026-12-23",
+    "id": "fd1a41cab2283798c65d",
+    "title": "Forensic Localization in Multi-Agent Systems",
+    "date": "2026-12-25",
     "category": "GPU",
-    "summary": "Intel reports pre-production D270 validation using vLLM and SGLang, including low-precision model checkpoints. The test card had 160 GiB LPDDR5X; this is data-center inference hardware, not a retail edge GPU.",
-    "tags": ["Intel", "GPU", "INT4", "vLLM"],
-    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Distributed Computing",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2612.09438"
   },
   {
-    "id": "jetson-orin-nano",
-    "title": "Jetson Orin Nano Super: a compact edge development platform",
-    "date": "2026-12-24",
+    "id": "fcdbbeee3aa988647ca7",
+    "title": "GRAIL-AMC: Diffusion-Based Generative Replay for Class-Incremental Automatic Modulation Classification",
+    "date": "2026-12-25",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.40431"
+  },
+  {
+    "id": "fbef442c4fe63e634555",
+    "title": "CPformer: A Multi-Scale Cross-Patch Transformer for Time Series Forecasting",
+    "date": "2026-12-25",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.40413"
+  },
+  {
+    "id": "f5b8bac268664b596ff2",
+    "title": "LLM Unlearning Evaluation with TRIAGE",
+    "date": "2026-12-25",
+    "category": "Benchmarks",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2609.32103"
+  },
+  {
+    "id": "f112374a786ee4e4bb5d",
+    "title": "Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations",
+    "date": "2026-12-25",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Distributed Computing",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2612.40066"
+  },
+  {
+    "id": "eeccd502769d56d33a34",
+    "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+    "date": "2026-12-25",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.41317"
+  },
+  {
+    "id": "ecaddd7573b39c938dcc",
+    "title": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving",
+    "date": "2026-12-25",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Computer Architecture. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Computer Architecture"
+    ],
+    "url": "https://arxiv.org/abs/2612.40988"
+  },
+  {
+    "id": "ea8d4e30a3f1eb049b1c",
+    "title": "Grounded Entity-Attribute-Value Extraction from Operational Documents",
+    "date": "2026-12-25",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.39997"
+  },
+  {
+    "id": "e87cb95ea76c5e450dcd",
+    "title": "From Myopic to Foresighted: Long-Horizon Planning in LLM Agents",
+    "date": "2026-12-25",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2601.22311"
+  },
+  {
+    "id": "e76d0d4fe6e976ea7f27",
+    "title": "Distance based feature selection for microRNA-cancer classification",
+    "date": "2026-12-25",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.41404"
+  },
+  {
+    "id": "e7470901ddd4f6595e10",
+    "title": "Marrying Delay-Doppler Waveforms and Parallel Computing: Zak-OTFS on GPUs",
+    "date": "2026-12-25",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Distributed Computing",
+      "GPU"
+    ],
+    "url": "https://arxiv.org/abs/2612.40039"
+  },
+  {
+    "id": "e735cdc306104a8001e4",
+    "title": "Agentic Performance Analysis of Heterogeneous and Large-Scale Parallel Applications",
+    "date": "2026-12-25",
+    "category": "Benchmarks",
+    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Distributed Computing",
+      "GPU"
+    ],
+    "url": "https://arxiv.org/abs/2612.38436"
+  },
+  {
+    "id": "e7247ce4928d53112ba4",
+    "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
+    "date": "2026-12-25",
+    "category": "Benchmarks",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2612.40958"
+  },
+  {
+    "id": "e5cc57ca9fa68a6c1deb",
+    "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
+    "date": "2026-12-25",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.37206"
+  },
+  {
+    "id": "e54dbea89503ff7654c2",
+    "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+    "date": "2026-12-25",
+    "category": "Benchmarks",
+    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Distributed Computing"
+    ],
+    "url": "https://arxiv.org/abs/2612.39836"
+  },
+  {
+    "id": "e1f70c9acbbd68f406ef",
+    "title": "Miss-Rate-Oriented Candidate Scoring for Human Trajectory Prediction",
+    "date": "2026-12-25",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.40600"
+  },
+  {
+    "id": "e1ae4b6a8b75e630ea8e",
+    "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+    "date": "2026-12-25",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.40043"
+  },
+  {
+    "id": "ddc6b79fddf29b9bab21",
+    "title": "A Tensor-Train Framework for Bayesian Inference in High-Dimensional Systems: Applications to MIMO Detection and Channel Decoding",
+    "date": "2026-12-25",
     "category": "Edge AI",
-    "summary": "Platform watch: the 8 GB unified-memory kit offers up to 67 sparse INT8 TOPS in Super mode. This is an existing product, not a new December launch.",
-    "tags": ["NVIDIA", "Jetson", "INT8", "Robotics"],
-    "url": "https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/"
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "NPU",
+      "Inference"
+    ],
+    "url": "https://arxiv.org/abs/2604.05890"
   },
   {
     "id": "jetson-thor",
@@ -23,17 +212,27 @@
     "date": "2026-12-24",
     "category": "Edge AI",
     "summary": "Platform watch: Thor combines a Blackwell GPU and 128 GB of shared LPDDR5X memory. Its advertised 2,070 FP4 sparse TFLOPS are a peak vendor figure, not directly comparable to dense INT8 TOPS.",
-    "tags": ["NVIDIA", "Thor", "FP4", "Robotics"],
+    "tags": [
+      "NVIDIA",
+      "Thor",
+      "FP4",
+      "Robotics"
+    ],
     "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/"
   },
   {
-    "id": "dragonwing-iq9",
-    "title": "Qualcomm Dragonwing IQ9: industrial edge compute",
+    "id": "jetson-orin-nano",
+    "title": "Jetson Orin Nano Super: a compact edge development platform",
     "date": "2026-12-24",
     "category": "Edge AI",
-    "summary": "Platform watch: the IQ-9075 targets demanding industrial applications with up to 100 dense INT8 TOPS, camera interfaces and integrated safety features. Evaluate SDK operator support and thermals with your workload.",
-    "tags": ["Qualcomm", "NPU", "Industrial", "INT8"],
-    "url": "https://www.qualcomm.com/internet-of-things/products/iq9-series/iq-9075"
+    "summary": "Platform watch: the 8 GB unified-memory kit offers up to 67 sparse INT8 TOPS in Super mode. This is an existing product, not a new December launch.",
+    "tags": [
+      "NVIDIA",
+      "Jetson",
+      "INT8",
+      "Robotics"
+    ],
+    "url": "https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/"
   },
   {
     "id": "gemma-litert",
@@ -41,8 +240,41 @@
     "date": "2026-12-24",
     "category": "Open Source",
     "summary": "Model watch: a documented Gemma 4 E2B LiteRT-LM revision weighs 2.58 GB on disk. Its mixed-precision tensors and memory-mapped embeddings mean file size and resident memory are different measures.",
-    "tags": ["Google", "LiteRT", "Gemma", "Quantization"],
+    "tags": [
+      "Google",
+      "LiteRT",
+      "Gemma",
+      "Quantization"
+    ],
     "url": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/blob/95d108359598714b42933b5efff29987823e688b/README.md"
+  },
+  {
+    "id": "dragonwing-iq9",
+    "title": "Qualcomm Dragonwing IQ9: industrial edge compute",
+    "date": "2026-12-24",
+    "category": "Edge AI",
+    "summary": "Platform watch: the IQ-9075 targets demanding industrial applications with up to 100 dense INT8 TOPS, camera interfaces and integrated safety features. Evaluate SDK operator support and thermals with your workload.",
+    "tags": [
+      "Qualcomm",
+      "NPU",
+      "Industrial",
+      "INT8"
+    ],
+    "url": "https://www.qualcomm.com/internet-of-things/products/iq9-series/iq-9075"
+  },
+  {
+    "id": "intel-d270",
+    "title": "Intel GPU D270: software readiness for frontier inference",
+    "date": "2026-12-23",
+    "category": "GPU",
+    "summary": "Intel reports pre-production D270 validation using vLLM and SGLang, including low-precision model checkpoints. The test card had 160 GiB LPDDR5X; this is data-center inference hardware, not a retail edge GPU.",
+    "tags": [
+      "Intel",
+      "GPU",
+      "INT4",
+      "vLLM"
+    ],
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
   },
   {
     "id": "tensorrt-rtx",
@@ -50,7 +282,12 @@
     "date": "2026-12-17",
     "category": "Benchmarks",
     "summary": "NVIDIA describes compiling diffusion transformer workloads for RTX. Compare the reported results using the same model, input shapes, warm-up policy and device; they are not universal speedups.",
-    "tags": ["NVIDIA", "TensorRT", "Latency", "Profiling"],
+    "tags": [
+      "NVIDIA",
+      "TensorRT",
+      "Latency",
+      "Profiling"
+    ],
     "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
   }
 ]
