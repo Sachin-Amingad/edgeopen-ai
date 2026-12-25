@@ -223,6 +223,9 @@ jobs:
         run: |
           mkdir -p _site
           cp ./*.html daily-news.json _site/
+          for f in manifest.webmanifest sw.js icon-192.png icon-512.png; do
+            if [ -f "$f" ]; then cp "$f" _site/; fi
+          done
           touch _site/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
