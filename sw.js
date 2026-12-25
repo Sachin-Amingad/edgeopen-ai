@@ -1,7 +1,7 @@
 'use strict';
 // Cache only the app's public assets; all news/content uses network first.
-const CACHE='edgeopen-public-v1';
-const ASSETS=['./','index.html','engineering-hub.html','quantized-llm-guide.html','about.html','privacy.html','daily-news.json','manifest.webmanifest','icon-192.png','icon-512.png'].map(p=>new URL(p,self.registration.scope).href);
+const CACHE='edgeopen-public-v2';
+const ASSETS=['./','index.html','engineering-hub.html','news.html','research.html','gpu-internals.html','hardware.html','benchmarks.html','open-source.html','learning.html','quantized-llm-guide.html','about.html','privacy.html','daily-news.json','manifest.webmanifest','icon-192.png','icon-512.png'].map(p=>new URL(p,self.registration.scope).href);
 const PATHS=new Set(ASSETS.map(p=>new URL(p).pathname));
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('edgeopen-public-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
