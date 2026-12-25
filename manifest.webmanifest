@@ -1,0 +1,46 @@
+{
+  "id": "./",
+  "name": "EdgeOpen.AI \u2014 GPU & Edge AI",
+  "short_name": "EdgeOpen.AI",
+  "description": "GPU research, engineering tutorials, hardware comparisons and interactive AI tools curated by Sachin Amingad.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Research hub",
+      "url": "engineering-hub.html#research"
+    },
+    {
+      "name": "VRAM calculator",
+      "url": "quantized-llm-guide.html#calculator"
+    },
+    {
+      "name": "Hardware comparison",
+      "url": "engineering-hub.html#hardware"
+    }
+  ]
+}
