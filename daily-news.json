@@ -221,73 +221,133 @@
     "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/"
   },
   {
-    "id": "jetson-orin-nano",
-    "title": "Jetson Orin Nano Super: a compact edge development platform",
-    "date": "2026-12-24",
+    "id": "52890464b930b8e67fe1",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "date": "2026-12-21",
     "category": "Edge AI",
-    "summary": "Platform watch: the 8 GB unified-memory kit offers up to 67 sparse INT8 TOPS in Super mode. This is an existing product, not a new December launch.",
+    "summary": "Source-linked update from Hugging Face. Read the original for technical details and limitations.",
     "tags": [
-      "NVIDIA",
-      "Jetson",
-      "INT8",
-      "Robotics"
+      "Hugging Face"
     ],
-    "url": "https://developer.nvidia.com/blog/nvidia-jetson-orin-nano-developer-kit-gets-a-super-boost/"
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   },
   {
-    "id": "gemma-litert",
-    "title": "LiteRT-LM and Gemma 4 E2B: mixed-precision on-device inference",
-    "date": "2026-12-24",
+    "id": "01e93580bc305207fd6e",
+    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+    "date": "2026-12-18",
     "category": "Open Source",
-    "summary": "Model watch: a documented Gemma 4 E2B LiteRT-LM revision weighs 2.58 GB on disk. Its mixed-precision tensors and memory-mapped embeddings mean file size and resident memory are different measures.",
+    "summary": "Source-linked update from NVIDIA Developer. Read the original for technical details and limitations.",
     "tags": [
-      "Google",
-      "LiteRT",
-      "Gemma",
-      "Quantization"
-    ],
-    "url": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/blob/95d108359598714b42933b5efff29987823e688b/README.md"
-  },
-  {
-    "id": "dragonwing-iq9",
-    "title": "Qualcomm Dragonwing IQ9: industrial edge compute",
-    "date": "2026-12-24",
-    "category": "Edge AI",
-    "summary": "Platform watch: the IQ-9075 targets demanding industrial applications with up to 100 dense INT8 TOPS, camera interfaces and integrated safety features. Evaluate SDK operator support and thermals with your workload.",
-    "tags": [
-      "Qualcomm",
-      "NPU",
-      "Industrial",
-      "INT8"
-    ],
-    "url": "https://www.qualcomm.com/internet-of-things/products/iq9-series/iq-9075"
-  },
-  {
-    "id": "intel-d270",
-    "title": "Intel GPU D270: software readiness for frontier inference",
-    "date": "2026-12-23",
-    "category": "GPU",
-    "summary": "Intel reports pre-production D270 validation using vLLM and SGLang, including low-precision model checkpoints. The test card had 160 GiB LPDDR5X; this is data-center inference hardware, not a retail edge GPU.",
-    "tags": [
-      "Intel",
+      "NVIDIA Developer",
       "GPU",
-      "INT4",
-      "vLLM"
+      "LLM",
+      "Inference"
     ],
-    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo"
   },
   {
-    "id": "tensorrt-rtx",
-    "title": "Torch-TensorRT-RTX: measuring diffusion inference improvements",
+    "id": "8483b1efd9a4276fadd1",
+    "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
     "date": "2026-12-17",
     "category": "Benchmarks",
     "summary": "NVIDIA describes compiling diffusion transformer workloads for RTX. Compare the reported results using the same model, input shapes, warm-up policy and device; they are not universal speedups.",
     "tags": [
-      "NVIDIA",
-      "TensorRT",
-      "Latency",
-      "Profiling"
+      "NVIDIA Developer",
+      "GPU"
     ],
-    "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+    "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx"
+  },
+  {
+    "id": "26040c66e29ca444920f",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "date": "2026-12-17",
+    "category": "Open Source",
+    "summary": "Source-linked update from Hugging Face. Read the original for technical details and limitations.",
+    "tags": [
+      "Hugging Face",
+      "LLM"
+    ],
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+  },
+  {
+    "id": "397a4f611f6c9cd324ec",
+    "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+    "date": "2026-12-16",
+    "category": "Edge AI",
+    "summary": "Source-linked update from NVIDIA Developer. Read the original for technical details and limitations.",
+    "tags": [
+      "NVIDIA Developer"
+    ],
+    "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson"
+  },
+  {
+    "id": "b0322f4778df8572a953",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "date": "2026-12-15",
+    "category": "Edge AI",
+    "summary": "Source-linked update from Hugging Face. Read the original for technical details and limitations.",
+    "tags": [
+      "Hugging Face"
+    ],
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+  },
+  {
+    "id": "1bbfacbf7e00fdfc8d14",
+    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+    "date": "2026-12-14",
+    "category": "GPU",
+    "summary": "Source-linked update from NVIDIA Developer. Read the original for technical details and limitations.",
+    "tags": [
+      "NVIDIA Developer",
+      "LLM"
+    ],
+    "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin"
+  },
+  {
+    "id": "e139230d88f71be26c8c",
+    "title": "Accelerating Color’s beta development with open models",
+    "date": "2026-12-10",
+    "category": "GPU",
+    "summary": "Source-linked update from Hugging Face. Read the original for technical details and limitations.",
+    "tags": [
+      "Hugging Face"
+    ],
+    "url": "https://huggingface.co/blog/color-speech"
+  },
+  {
+    "id": "83f53d7fcbd43b0dff8a",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "date": "2026-12-10",
+    "category": "GPU",
+    "summary": "Source-linked update from Hugging Face. Read the original for technical details and limitations.",
+    "tags": [
+      "Hugging Face",
+      "GPU"
+    ],
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+  },
+  {
+    "id": "7ef6d4e6a23f3948f63d",
+    "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+    "date": "2026-12-09",
+    "category": "GPU",
+    "summary": "Source-linked update from NVIDIA Developer. Read the original for technical details and limitations.",
+    "tags": [
+      "NVIDIA Developer",
+      "GPU"
+    ],
+    "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics"
+  },
+  {
+    "id": "4be7f359805b1b5a3fd2",
+    "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+    "date": "2026-12-08",
+    "category": "GPU",
+    "summary": "Source-linked update from NVIDIA Developer. Read the original for technical details and limitations.",
+    "tags": [
+      "NVIDIA Developer",
+      "GPU"
+    ],
+    "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation"
   }
 ]
