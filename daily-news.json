@@ -1,5 +1,216 @@
 [
   {
+    "id": "ffdc10fb83c5993b1959",
+    "title": "On Randomness in Agentic Evals",
+    "date": "2026-12-30",
+    "category": "Benchmarks",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2602.07150"
+  },
+  {
+    "id": "ff16ffa977ebb3150fe7",
+    "title": "TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training",
+    "date": "2026-12-30",
+    "category": "Open Source",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "LLM",
+      "Quantization",
+      "Inference"
+    ],
+    "url": "https://arxiv.org/abs/2612.45839"
+  },
+  {
+    "id": "fddcfe3292e2ee5b949c",
+    "title": "BaseQuant: High-Fidelity Quantisation for Local LLM Inference",
+    "date": "2026-12-30",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "LLM",
+      "Inference"
+    ],
+    "url": "https://arxiv.org/abs/2612.45785"
+  },
+  {
+    "id": "fdd3dd80d867d996ac7d",
+    "title": "PRISM: Precision Recovery through Importance and Sensitivity Mapping in Quantized DINOv3 Vision Models",
+    "date": "2026-12-30",
+    "category": "Open Source",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "Quantization"
+    ],
+    "url": "https://arxiv.org/abs/2612.45643"
+  },
+  {
+    "id": "fc46b764892b2704fa3d",
+    "title": "SPOT-Occ: Sparse Prototype-guided Transformer for Camera-based 3D Occupancy Prediction",
+    "date": "2026-12-30",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2602.04240"
+  },
+  {
+    "id": "fc2cd545ad7c2dbd675e",
+    "title": "COPC: Coupled Off-Policy Correction for Asynchronous LLM Reinforcement Learning",
+    "date": "2026-12-30",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2610.09597"
+  },
+  {
+    "id": "fb780583639f2ffcbc1e",
+    "title": "Task-Based double-precision linear algebra on Tenstorrent Blackhole",
+    "date": "2026-12-30",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Distributed Computing"
+    ],
+    "url": "https://arxiv.org/abs/2612.47031"
+  },
+  {
+    "id": "fb3dbbd1b46e3fbfa2a6",
+    "title": "When Geometry Matches Language: A Controlled Re-evaluation of InstructNav for ObjectNav",
+    "date": "2026-12-30",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2507.20021"
+  },
+  {
+    "id": "fa613806216dd778c567",
+    "title": "Survey of NLU Benchmarks Diagnosing Linguistic Phenomena: Why not Standardize Diagnostics Benchmarks?",
+    "date": "2026-12-30",
+    "category": "Benchmarks",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2507.20419"
+  },
+  {
+    "id": "fa3ca62923815fd3e118",
+    "title": "The Inference-Compute Frontier for Limit Order Book Prediction",
+    "date": "2026-12-30",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "Inference"
+    ],
+    "url": "https://arxiv.org/abs/2606.25986"
+  },
+  {
+    "id": "f1f206304fe1d4808d4d",
+    "title": "Learning Transferable Representations Across Distributional Shifts via Koopman Operator and Optimal Transport",
+    "date": "2026-12-30",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2611.40883"
+  },
+  {
+    "id": "f1d23a8d4a0706fa08eb",
+    "title": "Tailoring Teaching to Aptitude: Direction-Adaptive Self-Distillation for LLM Reasoning",
+    "date": "2026-12-30",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2605.22263"
+  },
+  {
+    "id": "f0c66db46830507e9add",
+    "title": "OceanGym: A Benchmark Environment for Underwater Embodied Agents",
+    "date": "2026-12-30",
+    "category": "Benchmarks",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2509.26536"
+  },
+  {
+    "id": "eebf639acfec0de6766d",
+    "title": "Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability",
+    "date": "2026-12-30",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "Inference"
+    ],
+    "url": "https://arxiv.org/abs/2612.46850"
+  },
+  {
+    "id": "eea714b064cb5772c71c",
+    "title": "CEE: An Inference-Time Jailbreak Defense for Embodied Intelligence via Subspace Concept Rotation",
+    "date": "2026-12-30",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "LLM",
+      "Inference"
+    ],
+    "url": "https://arxiv.org/abs/2504.13201"
+  },
+  {
+    "id": "ee9970e543faeadb5afa",
+    "title": "Screening tables as supervision: a contemporary reaction benchmark and data-efficient condition recommendation",
+    "date": "2026-12-30",
+    "category": "Benchmarks",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.45937"
+  },
+  {
+    "id": "ee194be26e9fffa398b6",
+    "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+    "date": "2026-12-30",
+    "category": "Benchmarks",
+    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Distributed Computing",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2612.45601"
+  },
+  {
+    "id": "edf062c3b0bcf9984d69",
+    "title": "Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models",
+    "date": "2026-12-30",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Distributed Computing"
+    ],
+    "url": "https://arxiv.org/abs/2612.46794"
+  },
+  {
     "id": "fd1a41cab2283798c65d",
     "title": "Forensic Localization in Multi-Agent Systems",
     "date": "2026-12-25",
@@ -136,218 +347,5 @@
       "GPU"
     ],
     "url": "https://arxiv.org/abs/2612.38436"
-  },
-  {
-    "id": "e7247ce4928d53112ba4",
-    "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
-    "date": "2026-12-25",
-    "category": "Benchmarks",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning",
-      "LLM"
-    ],
-    "url": "https://arxiv.org/abs/2612.40958"
-  },
-  {
-    "id": "e5cc57ca9fa68a6c1deb",
-    "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning"
-    ],
-    "url": "https://arxiv.org/abs/2612.37206"
-  },
-  {
-    "id": "e54dbea89503ff7654c2",
-    "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-    "date": "2026-12-25",
-    "category": "Benchmarks",
-    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Distributed Computing"
-    ],
-    "url": "https://arxiv.org/abs/2612.39836"
-  },
-  {
-    "id": "e1f70c9acbbd68f406ef",
-    "title": "Miss-Rate-Oriented Candidate Scoring for Human Trajectory Prediction",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning"
-    ],
-    "url": "https://arxiv.org/abs/2612.40600"
-  },
-  {
-    "id": "e1ae4b6a8b75e630ea8e",
-    "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning"
-    ],
-    "url": "https://arxiv.org/abs/2612.40043"
-  },
-  {
-    "id": "ddc6b79fddf29b9bab21",
-    "title": "A Tensor-Train Framework for Bayesian Inference in High-Dimensional Systems: Applications to MIMO Detection and Channel Decoding",
-    "date": "2026-12-25",
-    "category": "Edge AI",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning",
-      "NPU",
-      "Inference"
-    ],
-    "url": "https://arxiv.org/abs/2604.05890"
-  },
-  {
-    "id": "jetson-thor",
-    "title": "Jetson AGX Thor and T5000: larger models at the edge",
-    "date": "2026-12-24",
-    "category": "Edge AI",
-    "summary": "Platform watch: Thor combines a Blackwell GPU and 128 GB of shared LPDDR5X memory. Its advertised 2,070 FP4 sparse TFLOPS are a peak vendor figure, not directly comparable to dense INT8 TOPS.",
-    "tags": [
-      "NVIDIA",
-      "Thor",
-      "FP4",
-      "Robotics"
-    ],
-    "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/"
-  },
-  {
-    "id": "52890464b930b8e67fe1",
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "date": "2026-12-21",
-    "category": "Edge AI",
-    "summary": "Source-linked update from Hugging Face. Read the original for technical details and limitations.",
-    "tags": [
-      "Hugging Face"
-    ],
-    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-  },
-  {
-    "id": "01e93580bc305207fd6e",
-    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-    "date": "2026-12-18",
-    "category": "Open Source",
-    "summary": "Source-linked update from NVIDIA Developer. Read the original for technical details and limitations.",
-    "tags": [
-      "NVIDIA Developer",
-      "GPU",
-      "LLM",
-      "Inference"
-    ],
-    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo"
-  },
-  {
-    "id": "8483b1efd9a4276fadd1",
-    "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
-    "date": "2026-12-17",
-    "category": "Benchmarks",
-    "summary": "NVIDIA describes compiling diffusion transformer workloads for RTX. Compare the reported results using the same model, input shapes, warm-up policy and device; they are not universal speedups.",
-    "tags": [
-      "NVIDIA Developer",
-      "GPU"
-    ],
-    "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx"
-  },
-  {
-    "id": "26040c66e29ca444920f",
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "date": "2026-12-17",
-    "category": "Open Source",
-    "summary": "Source-linked update from Hugging Face. Read the original for technical details and limitations.",
-    "tags": [
-      "Hugging Face",
-      "LLM"
-    ],
-    "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
-  },
-  {
-    "id": "397a4f611f6c9cd324ec",
-    "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
-    "date": "2026-12-16",
-    "category": "Edge AI",
-    "summary": "Source-linked update from NVIDIA Developer. Read the original for technical details and limitations.",
-    "tags": [
-      "NVIDIA Developer"
-    ],
-    "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson"
-  },
-  {
-    "id": "b0322f4778df8572a953",
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "date": "2026-12-15",
-    "category": "Edge AI",
-    "summary": "Source-linked update from Hugging Face. Read the original for technical details and limitations.",
-    "tags": [
-      "Hugging Face"
-    ],
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
-  },
-  {
-    "id": "1bbfacbf7e00fdfc8d14",
-    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-    "date": "2026-12-14",
-    "category": "GPU",
-    "summary": "Source-linked update from NVIDIA Developer. Read the original for technical details and limitations.",
-    "tags": [
-      "NVIDIA Developer",
-      "LLM"
-    ],
-    "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin"
-  },
-  {
-    "id": "e139230d88f71be26c8c",
-    "title": "Accelerating Color’s beta development with open models",
-    "date": "2026-12-10",
-    "category": "GPU",
-    "summary": "Source-linked update from Hugging Face. Read the original for technical details and limitations.",
-    "tags": [
-      "Hugging Face"
-    ],
-    "url": "https://huggingface.co/blog/color-speech"
-  },
-  {
-    "id": "83f53d7fcbd43b0dff8a",
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "date": "2026-12-10",
-    "category": "GPU",
-    "summary": "Source-linked update from Hugging Face. Read the original for technical details and limitations.",
-    "tags": [
-      "Hugging Face",
-      "GPU"
-    ],
-    "url": "https://huggingface.co/blog/qvac/transcribepsy2"
-  },
-  {
-    "id": "7ef6d4e6a23f3948f63d",
-    "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
-    "date": "2026-12-09",
-    "category": "GPU",
-    "summary": "Source-linked update from NVIDIA Developer. Read the original for technical details and limitations.",
-    "tags": [
-      "NVIDIA Developer",
-      "GPU"
-    ],
-    "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics"
-  },
-  {
-    "id": "4be7f359805b1b5a3fd2",
-    "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
-    "date": "2026-12-08",
-    "category": "GPU",
-    "summary": "Source-linked update from NVIDIA Developer. Read the original for technical details and limitations.",
-    "tags": [
-      "NVIDIA Developer",
-      "GPU"
-    ],
-    "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation"
   }
 ]
