@@ -1,5 +1,216 @@
 [
   {
+    "id": "fea1d4b79f7db352b9f3",
+    "title": "Toward Reliable RAN and Unthrottled LLM Serving for AI-and-RAN",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Distributed Computing",
+      "GPU",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2612.47705"
+  },
+  {
+    "id": "fe16f9f80245dff9bbec",
+    "title": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.48217"
+  },
+  {
+    "id": "fdb9f10297559a01b63d",
+    "title": "DeltaServe: Host-Agnostic Co-Serving of Inference and Fine-Tuning for LLMs",
+    "date": "2026-12-31",
+    "category": "Benchmarks",
+    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Distributed Computing",
+      "GPU",
+      "LLM",
+      "Inference"
+    ],
+    "url": "https://arxiv.org/abs/2607.28848"
+  },
+  {
+    "id": "f8f099da300d60ac3905",
+    "title": "Information-based feature unlearning: A quantum-inspired perspective on trustworthy AI",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.48861"
+  },
+  {
+    "id": "f83921e4ec5d258f9ec4",
+    "title": "Learning to Couple: Context-Adaptive Joint Denoising for Diffusion Language Models",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2610.25723"
+  },
+  {
+    "id": "f7a987a66e688a39d13b",
+    "title": "Post-hoc refinement of multi-task jet flavour tagging with auxiliary readouts",
+    "date": "2026-12-31",
+    "category": "Edge AI",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.16455"
+  },
+  {
+    "id": "f66783a60fe785e203f2",
+    "title": "Tensor Compression and Mixture-of-Paths Sampling for Density Ratio Estimation under Weak Overlap",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.48405"
+  },
+  {
+    "id": "f2d263118e429b4502de",
+    "title": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Distributed Computing",
+      "GPU",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2612.47674"
+  },
+  {
+    "id": "f145f33b3a1e24a06c53",
+    "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2612.48915"
+  },
+  {
+    "id": "eff63a108728607191a0",
+    "title": "PA-Tree: Sparse CDF Distillation for Sampling-Aware Speculative Decoding",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.47627"
+  },
+  {
+    "id": "edb4064eeb0d403df0c0",
+    "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+    "date": "2026-12-31",
+    "category": "Benchmarks",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.47800"
+  },
+  {
+    "id": "ecb0f8d6bd2ecd387396",
+    "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2612.47304"
+  },
+  {
+    "id": "ec7a46c41249e2c1149b",
+    "title": "SailDSE: Selective and Adaptive Intervention with LLMs for Hardware Design Space Exploration",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Computer Architecture. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Computer Architecture",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2612.47315"
+  },
+  {
+    "id": "ebebccdc6dbc6aa71672",
+    "title": "Replay-Consistent Is Not Correct: A Case Study and a Ground-Truth Test for Decision-Certificate Verifiers",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2612.48620"
+  },
+  {
+    "id": "eb17b7df4f4ac014122d",
+    "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "GPU"
+    ],
+    "url": "https://arxiv.org/abs/2612.49114"
+  },
+  {
+    "id": "ea95d7289a80aa73420f",
+    "title": "Correcting Split Selection in Online Decision Trees via Anytime-Valid Inference",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "Inference"
+    ],
+    "url": "https://arxiv.org/abs/2605.31239"
+  },
+  {
+    "id": "ea70c947941fc93d0cce",
+    "title": "Backward-State Policy Is Part of the Learning Algorithm",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2609.39813"
+  },
+  {
+    "id": "e8c205c67288fe0c90e1",
+    "title": "Learned Hindsight Credit Assignment for Long-Horizon LLM Agents",
+    "date": "2026-12-31",
+    "category": "GPU",
+    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
+    "tags": [
+      "arXiv Machine Learning",
+      "LLM"
+    ],
+    "url": "https://arxiv.org/abs/2612.09361"
+  },
+  {
     "id": "ffdc10fb83c5993b1959",
     "title": "On Randomness in Agentic Evals",
     "date": "2026-12-30",
@@ -139,213 +350,5 @@
       "LLM"
     ],
     "url": "https://arxiv.org/abs/2605.22263"
-  },
-  {
-    "id": "f0c66db46830507e9add",
-    "title": "OceanGym: A Benchmark Environment for Underwater Embodied Agents",
-    "date": "2026-12-30",
-    "category": "Benchmarks",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning"
-    ],
-    "url": "https://arxiv.org/abs/2509.26536"
-  },
-  {
-    "id": "eebf639acfec0de6766d",
-    "title": "Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability",
-    "date": "2026-12-30",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning",
-      "Inference"
-    ],
-    "url": "https://arxiv.org/abs/2612.46850"
-  },
-  {
-    "id": "eea714b064cb5772c71c",
-    "title": "CEE: An Inference-Time Jailbreak Defense for Embodied Intelligence via Subspace Concept Rotation",
-    "date": "2026-12-30",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning",
-      "LLM",
-      "Inference"
-    ],
-    "url": "https://arxiv.org/abs/2504.13201"
-  },
-  {
-    "id": "ee9970e543faeadb5afa",
-    "title": "Screening tables as supervision: a contemporary reaction benchmark and data-efficient condition recommendation",
-    "date": "2026-12-30",
-    "category": "Benchmarks",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning"
-    ],
-    "url": "https://arxiv.org/abs/2612.45937"
-  },
-  {
-    "id": "ee194be26e9fffa398b6",
-    "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
-    "date": "2026-12-30",
-    "category": "Benchmarks",
-    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Distributed Computing",
-      "LLM"
-    ],
-    "url": "https://arxiv.org/abs/2612.45601"
-  },
-  {
-    "id": "edf062c3b0bcf9984d69",
-    "title": "Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models",
-    "date": "2026-12-30",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Distributed Computing"
-    ],
-    "url": "https://arxiv.org/abs/2612.46794"
-  },
-  {
-    "id": "fd1a41cab2283798c65d",
-    "title": "Forensic Localization in Multi-Agent Systems",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Distributed Computing",
-      "LLM"
-    ],
-    "url": "https://arxiv.org/abs/2612.09438"
-  },
-  {
-    "id": "fcdbbeee3aa988647ca7",
-    "title": "GRAIL-AMC: Diffusion-Based Generative Replay for Class-Incremental Automatic Modulation Classification",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning"
-    ],
-    "url": "https://arxiv.org/abs/2612.40431"
-  },
-  {
-    "id": "fbef442c4fe63e634555",
-    "title": "CPformer: A Multi-Scale Cross-Patch Transformer for Time Series Forecasting",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning"
-    ],
-    "url": "https://arxiv.org/abs/2612.40413"
-  },
-  {
-    "id": "f5b8bac268664b596ff2",
-    "title": "LLM Unlearning Evaluation with TRIAGE",
-    "date": "2026-12-25",
-    "category": "Benchmarks",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning",
-      "LLM"
-    ],
-    "url": "https://arxiv.org/abs/2609.32103"
-  },
-  {
-    "id": "f112374a786ee4e4bb5d",
-    "title": "Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Distributed Computing",
-      "LLM"
-    ],
-    "url": "https://arxiv.org/abs/2612.40066"
-  },
-  {
-    "id": "eeccd502769d56d33a34",
-    "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning"
-    ],
-    "url": "https://arxiv.org/abs/2612.41317"
-  },
-  {
-    "id": "ecaddd7573b39c938dcc",
-    "title": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Computer Architecture. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Computer Architecture"
-    ],
-    "url": "https://arxiv.org/abs/2612.40988"
-  },
-  {
-    "id": "ea8d4e30a3f1eb049b1c",
-    "title": "Grounded Entity-Attribute-Value Extraction from Operational Documents",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning"
-    ],
-    "url": "https://arxiv.org/abs/2612.39997"
-  },
-  {
-    "id": "e87cb95ea76c5e450dcd",
-    "title": "From Myopic to Foresighted: Long-Horizon Planning in LLM Agents",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning",
-      "LLM"
-    ],
-    "url": "https://arxiv.org/abs/2601.22311"
-  },
-  {
-    "id": "e76d0d4fe6e976ea7f27",
-    "title": "Distance based feature selection for microRNA-cancer classification",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Machine Learning"
-    ],
-    "url": "https://arxiv.org/abs/2612.41404"
-  },
-  {
-    "id": "e7470901ddd4f6595e10",
-    "title": "Marrying Delay-Doppler Waveforms and Parallel Computing: Zak-OTFS on GPUs",
-    "date": "2026-12-25",
-    "category": "GPU",
-    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Distributed Computing",
-      "GPU"
-    ],
-    "url": "https://arxiv.org/abs/2612.40039"
-  },
-  {
-    "id": "e735cdc306104a8001e4",
-    "title": "Agentic Performance Analysis of Heterogeneous and Large-Scale Parallel Applications",
-    "date": "2026-12-25",
-    "category": "Benchmarks",
-    "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
-    "tags": [
-      "arXiv Distributed Computing",
-      "GPU"
-    ],
-    "url": "https://arxiv.org/abs/2612.38436"
   }
 ]
