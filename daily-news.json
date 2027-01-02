@@ -2,7 +2,7 @@
   {
     "id": "ff864826b1e871e787b1",
     "title": "Teaching Coding Agents Engineering Judgment",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -13,7 +13,7 @@
   {
     "id": "fea9a0f3aa5ef5c42ca5",
     "title": "PAREX: Gold-Free Answer-Preserving Early Exit for Reasoning Models",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -24,7 +24,7 @@
   {
     "id": "fd8cb4171f8eec2bcd5b",
     "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "Benchmarks",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -35,7 +35,7 @@
   {
     "id": "fb954a20d6ac2f871402",
     "title": "M5: A Whole Genome Bacterial Encoder at Single Nucleotide Resolution",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -46,7 +46,7 @@
   {
     "id": "fa365d20696e61b9de2b",
     "title": "Balancing Accuracy and Efficiency in Time Series Foundation Model Selection",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -57,7 +57,7 @@
   {
     "id": "f8f099da300d60ac3905",
     "title": "From Explainability to Information Control: Feature Unlearning with Tensor Networks",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -68,7 +68,7 @@
   {
     "id": "f617384fa0dd2ff7f1cf",
     "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "Benchmarks",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -79,7 +79,7 @@
   {
     "id": "f4ca457ac040b905a1c3",
     "title": "MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -91,7 +91,7 @@
   {
     "id": "f4a52771d565140c9480",
     "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -102,11 +102,11 @@
   {
     "id": "e3512a3e61e25a974a07",
     "title": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Distributed Computing. Read the original for technical details and limitations.",
     "tags": [
-      "arXiv Distributed Computing",
+      "arXiv Machine Learning",
       "GPU"
     ],
     "url": "https://arxiv.org/abs/2612.50965"
@@ -114,7 +114,7 @@
   {
     "id": "e10fdf36b492dfef014b",
     "title": "Trusting What Agents Do, Not What They Score: Behavior-based Audit in Offline RL",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -125,7 +125,7 @@
   {
     "id": "deebdc9ffb1399b4c860",
     "title": "GridPC: Scalable Predictive Coding via Multigrid Credit Assignment",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -136,7 +136,7 @@
   {
     "id": "dd7871fe03b3930b0ab9",
     "title": "Robustness from Execution Structure in Learning-Augmented Non-Clairvoyant Scheduling",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -147,7 +147,7 @@
   {
     "id": "dd4d8ae52b48b1b21324",
     "title": "Superhuman AI for real-world multiplayer poker",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "Benchmarks",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -158,7 +158,7 @@
   {
     "id": "dafe878e6b4e68f84587",
     "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -169,7 +169,7 @@
   {
     "id": "dab86e2d53a6aaee3373",
     "title": "Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "Benchmarks",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -180,7 +180,7 @@
   {
     "id": "da00b14c469ed81697b9",
     "title": "Operator Thermomechanical Dissipation: A Continuous-Time Thermodynamically Closed Constitutive Neural Operator with Tetrahedral Directional Memory",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "GPU",
     "summary": "Source-linked update from arXiv Machine Learning. Read the original for technical details and limitations.",
     "tags": [
@@ -191,11 +191,11 @@
   {
     "id": "d5eff0d9551aa1f2bdee",
     "title": "A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "Edge AI",
     "summary": "Source-linked update from arXiv Computer Architecture. Read the original for technical details and limitations.",
     "tags": [
-      "arXiv Computer Architecture"
+      "arXiv Machine Learning"
     ],
     "url": "https://arxiv.org/abs/2612.50550"
   },
